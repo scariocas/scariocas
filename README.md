@@ -1,7 +1,7 @@
 
  
  <div style={flex:1, align="center" display: "flex" , align-items: "center", justify-content: "center", background-color: "#000"}>
- <h3><i>Olá, Bem vindo! Viagem longa? Descanse, tome uma água e explore um pouco por aqui.</i></h3><br>
+ <h3><i>Olá, Bem vindo!</i></h3><br>
  <a href="https://github.com/scaroffy">
    <img aling="center"  src="https://github-readme-stats.vercel.app/api?username=scariocas&show_icons=true&theme=dark&include_all_commits=true&count_private=true"  />
   </a>
